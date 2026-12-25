@@ -1,0 +1,66 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+.app-shell {
+    overflow-x: hidden;
+}
+
+.app-sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    transition: margin-left 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+@media (min-width: 768px) {
+    .app-shell.sidebar-collapsed .app-sidebar {
+        margin-left: -260px;
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .app-sidebar {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1040;
+        overflow-y: auto;
+        transform: translateX(-100%);
+        visibility: hidden;
+    }
+
+    .app-shell.sidebar-mobile-open .app-sidebar {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .sidebar-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 1035;
+        background-color: rgba(15, 23, 42, 0.45);
+    }
+
+    .app-shell.sidebar-mobile-open .sidebar-backdrop {
+        display: block;
+    }
+}
+
+.sidebar-group summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.sidebar-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.sidebar-chevron {
+    transition: transform 0.15s ease;
+}
+
+.sidebar-group[open] .sidebar-chevron {
+    transform: rotate(90deg);
+}
