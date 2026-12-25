@@ -14,7 +14,7 @@ Aplikasi web operasional dan administrasi terintegrasi untuk satu perusahaan ber
   - **Akun Demo Non-Produksi (`/login`):** panel masuk cepat per role via `UserSeeder::demoAccounts()` & `Login::loginDemo()` (`APP_ENV != production`).
   - **Migrasi Tampilan ke Bootstrap 5.3 & Bootstrap Icons:** konversi seluruh layout & 14 view Livewire (Vite bundle lokal `bootstrap` + `bootstrap-icons`, `UserRole::badgeClasses()`, `Paginator::useBootstrapFive()` + tema paginasi Livewire `bootstrap`).
   - **Navigasi Sidebar Dropdown & Toggleable:** seluruh kelompok modul (`HRIS`, `Payroll`, `Operasional`, `Arsip`, `Master Data`, `Referensi Tarif`, `Sistem`) dikelompokkan ke dropdown `<details class="sidebar-group">` dengan tombol `#sidebarToggle` (slide in/out di desktop & mobile, konten utama otomatis melebar, status tersimpan di `localStorage`).
-  - **Panduan Penggunaan & Peta Modul:** dokumentasi cara pakai lengkap tiap fitur di [`PANDUAN-PENGGUNAAN.md`](PANDUAN-PENGGUNAAN.md) serta pemetaan relasi kode-dokumen di [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md).
+  - **Panduan Penggunaan, Perancangan Sistem & Peta Modul:** dokumentasi cara pakai lengkap tiap fitur di [`PANDUAN-PENGGUNAAN.md`](PANDUAN-PENGGUNAAN.md), spesifikasi perancangan sistem lengkap (PRD, ERD, DFD Level 0/1, Use Case Diagram, Activity Diagram, Arsitektur Sistem, State & Sequence Diagram) di [`docs/README.md`](docs/README.md), serta pemetaan relasi kode-dokumen di [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md).
 
 ## Prasyarat
 - PHP `^8.3` (ekstensi `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `gd`, `zip`, `bcmath`)
